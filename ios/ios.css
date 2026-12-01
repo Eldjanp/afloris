@@ -1,0 +1,10 @@
+/* AF LORIS – iPhone: zona e sigurt (prerja e ekranit, shiriti i poshtëm) dhe dritarja "Ruaj / Ndaj" */
+html.ios body { padding-bottom: env(safe-area-inset-bottom); padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); -webkit-text-size-adjust: 100%; }
+html.ios input, html.ios select, html.ios textarea { font-size: 16px; } /* pa zmadhim automatik në iPhone */
+.m-sheet { position: fixed; inset: 0; z-index: 10000; background: rgba(8, 20, 50, .45); display: flex; align-items: flex-end; justify-content: center; }
+.m-sheet-box { width: 100%; max-width: 480px; background: #fff; border-radius: 18px 18px 0 0; padding: 20px 18px calc(18px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; text-align: center; box-shadow: 0 -8px 30px rgba(0,0,0,.2); }
+.m-sheet-ico { font-size: 34px; line-height: 1; }
+.m-sheet-name { font-weight: 700; color: #0b2a6f; word-break: break-word; }
+.m-sheet-size { color: #667; font-size: 13px; margin-bottom: 4px; }
+.m-sheet-box .btn { width: 100%; justify-content: center; min-height: 46px; font-size: 16px; }
+html.ios .footer-ver::after { content: " · iPhone"; }
